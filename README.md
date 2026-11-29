@@ -57,9 +57,8 @@
 ## ▶️Як запустити проєкт "з нуля"
 Як запустити проєкт «з нуля»
 1. Встановлення інструментів
-- Python 3.10 або новішої версії
+- Python 3.12
 - Git
-- Visual Studio Code (необов'язково)
 2. Клонування репозиторію
 ```bash
 git clone https://github.com/killian563/Comparative-Analysis-of-Image-Compression-Reconstruction-Using-Pyramidal-and-Subband-Methods
