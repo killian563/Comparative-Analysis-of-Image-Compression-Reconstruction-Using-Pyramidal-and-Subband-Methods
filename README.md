@@ -63,6 +63,8 @@
 2. Клонування репозиторію
 ```bash
 git clone https://github.com/killian563/Comparative-Analysis-of-Image-Compression-Reconstruction-Using-Pyramidal-and-Subband-Methods
+
+```bash
 cd Comparative-Analysis-of-Image-Compression-Reconstruction-Using-Pyramidal-and-Subband-Methods
 ```
 
