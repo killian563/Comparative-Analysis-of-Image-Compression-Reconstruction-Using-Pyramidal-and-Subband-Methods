@@ -71,19 +71,19 @@ cd Comparative-Analysis-of-Image-Compression-Reconstruction-Using-Pyramidal-and-
 
 3. Створення віртуального середовища
 ```bash
-python -m venv venv
+py -m venv venv
 venv\Scripts\activate
 ```
 
 4. Встановлення бібліотек
 ```bash
-pip install numpy PyWavelets opencv-python matplotlib scikit-image
+py -m pip install numpy PyWavelets opencv-python matplotlib scikit-image
 ```
 
 
 5. Запуск проєкту
 ```bash
-python main.py
+py main.py
 ```
 
 6. Отримання результатів
